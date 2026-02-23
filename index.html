@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rastreador de Hábitos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Rastreador de Hábitos</h1>
+  </header>
+  <main class="container">
+    <aside class="sidebar">
+      <section class="add-habit">
+        <h2>Nuevo hábito</h2>
+        <input id="habitName" placeholder="Nombre del hábito" />
+        <input id="habitColor" type="color" value="#4caf50" />
+        <button id="addHabitBtn">Agregar</button>
+      </section>
+
+      <section class="habits-list">
+        <h2>Hábitos</h2>
+        <ul id="habits"></ul>
+      </section>
+
+      <section class="monthly-overview">
+        <h2>Progreso mensual</h2>
+        <div id="overview"></div>
+      </section>
+      
+      <section class="export-import">
+        <h2>Exportar / Importar</h2>
+        <div style="display:flex;gap:8px;flex-direction:column">
+          <div>
+            <button id="exportBtn">Descargar JSON</button>
+            <button id="saveFileBtn">Guardar archivo (si es compatible)</button>
+          </div>
+          <div>
+            <input id="importFile" type="file" accept="application/json" />
+            <button id="importBtn">Cargar JSON</button>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <section class="main-panel">
+      <div class="month-nav">
+        <button id="prevMonth">◀</button>
+        <h2 id="monthLabel"></h2>
+        <button id="nextMonth">▶</button>
+      </div>
+
+      <div id="calendar" class="calendar"></div>
+
+      <div class="progress">
+        <label>Porcentaje completado este mes:</label>
+        <div class="progress-bar"><div id="progressFill"></div></div>
+        <div id="progressText"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

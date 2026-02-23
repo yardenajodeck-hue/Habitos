@@ -1,0 +1,27 @@
+:root{--bg:#f5f7fb;--card:#ffffff;--muted:#666;--accent:#4caf50}
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:#222}
+header{background:var(--accent);color:#fff;padding:12px 16px}
+header h1{margin:0;font-size:18px}
+.container{display:flex;gap:16px;padding:16px}
+.sidebar{width:300px}
+.sidebar section{background:var(--card);padding:12px;border-radius:8px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.add-habit input{width:100%;padding:8px;margin-bottom:8px;border:1px solid #ddd;border-radius:6px}
+.add-habit button{width:100%;padding:8px;background:var(--accent);color:#fff;border:none;border-radius:6px;cursor:pointer}
+.habits-list ul{list-style:none;padding:0;margin:0}
+.habit-item{display:flex;align-items:center;justify-content:space-between;padding:8px;border-radius:6px;margin-bottom:6px;border:1px solid #eee}
+.habit-buttons button{margin-left:6px}
+.main-panel{flex:1}
+.month-nav{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.month-nav h2{flex:1;text-align:center;margin:0}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{background:var(--card);padding:8px;border-radius:6px;min-height:64px;display:flex;flex-direction:column;justify-content:space-between}
+.day .date{font-size:12px;color:var(--muted)}
+.progress{margin-top:12px}
+.progress-bar{background:#eee;height:12px;border-radius:8px;overflow:hidden}
+#progressFill{height:100%;width:0;background:var(--accent)}
+#overview .overview-item{display:flex;align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #eee}
+.small-dot{width:12px;height:12px;border-radius:50%;display:inline-block;margin-right:8px}
+.controls button{padding:6px 8px}
+
+@media(max-width:800px){.container{flex-direction:column}.sidebar{width:100%}}
